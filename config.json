@@ -1,0 +1,83 @@
+{
+  "agent": {
+    "name": "大黄蜂哨兵 Sentinel",
+    "listen_host": "127.0.0.1",
+    "listen_port": 8090,
+    "db": "data/sentinel.db",
+    "log_level": "info"
+  },
+  "collectors": {
+    "web_log": {
+      "enabled": true,
+      "paths": ["lab/logs/access.log"],
+      "poll_interval": 0.4,
+      "from_end": true
+    },
+    "host": {
+      "enabled": true,
+      "poll_interval": 2.0,
+      "watch_dirs": ["lab/webroot"],
+      "suspicious_ext": [".jsp", ".jspx", ".php", ".phtml", ".aspx", ".ashx", ".exe", ".dll", ".sh", ".bat", ".ps1", ".vbs", ".jar", ".war"]
+    },
+    "auth": {
+      "enabled": true,
+      "mode": "file",
+      "paths": ["lab/logs/auth.jsonl"],
+      "poll_interval": 1.0,
+      "evtx_max": 50
+    },
+    "net": {
+      "enabled": true,
+      "poll_interval": 2.0,
+      "ignore_loopback": true,
+      "pcap_paths": []
+    }
+  },
+  "detect": {
+    "min_alert_score": 20,
+    "incident_window": 600,
+    "escalate_per_tag": 8,
+    "multi_stage_bonus": 15,
+    "rate_threshold": 60,
+    "fail_threshold": 6,
+    "portscan_threshold": 6,
+    "notfound_ratio": 0.6,
+    "notfound_min": 8,
+    "anomaly_cooldown": 45
+  },
+  "brain": {
+    "enabled": false,
+    "base_url": "",
+    "api_key": "",
+    "model": "",
+    "timeout": 25,
+    "max_per_minute": 6,
+    "min_score": 55,
+    "max_evidence": 12
+  },
+  "response": {
+    "dry_run": true,
+    "auto_block_min_score": 70,
+    "block_minutes": { "critical": 1440, "high": 360, "medium": 60, "low": 15 },
+    "whitelist": ["127.0.0.1", "::1", "0.0.0.0", "localhost"],
+    "kill_process": true,
+    "quarantine": true,
+    "quarantine_dir": "data/quarantine",
+    "block_confirmed_only": true
+  },
+  "notify": {
+    "console": true,
+    "min_severity": "medium",
+    "email": {
+      "enabled": false,
+      "smtp_host": "",
+      "smtp_port": 465,
+      "use_ssl": true,
+      "username": "",
+      "password": "",
+      "from": "",
+      "to": []
+    },
+    "wecom": { "enabled": false, "webhook": "" }
+  }
+}

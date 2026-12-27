@@ -1,0 +1,1242 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51616)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51621)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51622)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51623)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51624)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51625)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51626)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51628)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51631)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51632)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51633)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51634)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51635)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51636)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51637)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51638)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51639)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51640)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51641)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51643)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51644)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51645)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51647)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51648)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51649)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51650)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51652)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51654)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51655)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51656)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51657)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51658)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51659)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51660)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51661)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51662)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51663)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51664)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51666)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51667)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51670)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 447, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 435, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "E:\dahuang\sentinel\lab\target.py", line 173, in do_GET
+    return self._finish(200, "ok", "text/plain")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LabRequestHandler._finish() takes 3 positional arguments but 4 were given
+----------------------------------------
+
+══════════════════════════════════════════════════════════════════════════
+  大黄蜂哨兵 · 靶场演示
+══════════════════════════════════════════════════════════════════════════
+  处置为演练模式：会记录将要执行的动作，但不改系统。
+  靶场服务已启动： http://127.0.0.1:8099
+
+══════════════════════════════════════════════════════════════════════════
+  攻击回放
+══════════════════════════════════════════════════════════════════════════
+  ▶ 离线抓包：端口扫描                源 192.0.2.80        SYN × 10 端口
+  ▶ 正常浏览                     源 192.0.2.5       7 请求
+  ▶ 内部监控探针                   源 10.20.30.40     40 请求
+
+====================================================================
+【中危】安全事件单 inc_a0fbb7a1e413
+攻击实体：203.0.113.10（ip）
+综合评分：50/100    告警数：2
+攻击阶段：侦察
+命中标签：扫描、扫描器
+研判结论：疑似攻击（置信度 55%）  研判方：heuristic
+攻击类型：自动化扫描器特征
+摘要：实体 203.0.113.10 在 0 秒内触发 1 条告警，主要为 自动化扫描器特征，覆盖 1 个攻击阶段，综合评分 50。（未启用模型研判：评分低于研判阈值）
+已执行处置：
+  - [已执行] notify → 203.0.113.10：已推送
+====================================================================
+  ▶ 目录与敏感文件扫描                源 203.0.113.10    29 请求
+
+====================================================================
+【中危】安全事件单 inc_3905b90b8e46
+攻击实体：203.0.113.11（ip）
+综合评分：50/100    告警数：2
+攻击阶段：侦察
+命中标签：扫描、扫描器
+研判结论：疑似攻击（置信度 55%）  研判方：heuristic
+攻击类型：自动化扫描器特征
+摘要：实体 203.0.113.11 在 0 秒内触发 1 条告警，主要为 自动化扫描器特征，覆盖 1 个攻击阶段，综合评分 50。（未启用模型研判：评分低于研判阈值）
+已执行处置：
+  - [已执行] notify → 203.0.113.11：已推送
+====================================================================
+  ▶ SQL 注入                   源 203.0.113.11    8 请求
+
+====================================================================
+【严重】安全事件单 inc_3905b90b8e46
+攻击实体：203.0.113.11（ip）
+综合评分：100/100    告警数：5
+攻击阶段：侦察 → 初始访问
+命中标签：SQL注入、扫描、扫描器、漏洞利用
+研判结论：真实攻击（置信度 86%）  研判方：heuristic
+攻击类型：SQL 注入、自动化扫描器特征
+摘要：实体 203.0.113.11 在 0 秒内触发 4 条告警，主要为 SQL 注入、自动化扫描器特征，覆盖 2 个攻击阶段，综合评分 100。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 203.0.113.11：已推送
+====================================================================
+  ▶ 跨站脚本                     源 198.51.100.20   4 请求
+
+====================================================================
+【高危】安全事件单 inc_526c78a00d7e
+攻击实体：198.51.100.20（ip）
+综合评分：70/100    告警数：3
+攻击阶段：初始访问
+命中标签：XSS、漏洞利用
+研判结论：疑似攻击（置信度 55%）  研判方：heuristic
+攻击类型：跨站脚本 (XSS)
+摘要：实体 198.51.100.20 在 0 秒内触发 2 条告警，主要为 跨站脚本 (XSS)，覆盖 1 个攻击阶段，综合评分 70。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 198.51.100.20：已推送
+====================================================================
+  ▶ 暴力破解并撞库成功                源 198.51.100.30   9 请求
+
+====================================================================
+【高危】安全事件单 inc_f46fc0b11142
+攻击实体：198.51.100.30（ip）
+综合评分：66/100    告警数：1
+攻击阶段：侦察
+命中标签：扫描、目录扫描
+研判结论：疑似攻击（置信度 55%）  研判方：heuristic
+攻击类型：目录枚举行为
+摘要：实体 198.51.100.30 在 0 秒内触发 1 条告警，主要为 目录枚举行为，覆盖 1 个攻击阶段，综合评分 66。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 198.51.100.30：已推送
+====================================================================
+
+====================================================================
+【严重】安全事件单 inc_f46fc0b11142
+攻击实体：198.51.100.30（ip）
+综合评分：90/100    告警数：4
+攻击阶段：侦察 → 凭据访问
+命中标签：凭据访问、弱口令、扫描、登录失败、目录扫描
+研判结论：真实攻击（置信度 84%）  研判方：heuristic
+攻击类型：目录枚举行为、弱口令账号尝试、登录失败
+摘要：实体 198.51.100.30 在 0 秒内触发 3 条告警，主要为 目录枚举行为、弱口令账号尝试、登录失败，覆盖 2 个攻击阶段，综合评分 90。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 198.51.100.30：已推送
+====================================================================
+
+====================================================================
+【中危】安全事件单 inc_8a6b68a59bfd
+攻击实体：203.0.113.40（ip）
+综合评分：50/100    告警数：1
+攻击阶段：侦察
+命中标签：扫描、扫描器
+研判结论：疑似攻击（置信度 55%）  研判方：heuristic
+攻击类型：自动化扫描器特征
+摘要：实体 203.0.113.40 在 0 秒内触发 1 条告警，主要为 自动化扫描器特征，覆盖 1 个攻击阶段，综合评分 50。（未启用模型研判：评分低于研判阈值）
+已执行处置：
+  - [已执行] notify → 203.0.113.40：已推送
+====================================================================
+  ▶ 上传并访问 Webshell           源 203.0.113.40    3 请求
+
+====================================================================
+【严重】安全事件单 inc_8a6b68a59bfd
+攻击实体：203.0.113.40（ip）
+综合评分：100/100    告警数：4
+攻击阶段：侦察 → 初始访问 → 持久化
+命中标签：Webshell、命令注入、扫描、扫描器、持久化、漏洞利用
+研判结论：真实攻击（置信度 89%）  研判方：heuristic
+攻击类型：Webshell 访问、Web 目录可疑文件落地、命令注入
+摘要：实体 203.0.113.40 在 1 秒内触发 4 条告警，主要为 Webshell 访问、Web 目录可疑文件落地、命令注入，覆盖 3 个攻击阶段，综合评分 100。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 203.0.113.40：已推送
+====================================================================
+
+====================================================================
+【严重】安全事件单 inc_1b775aa99d56
+攻击实体：203.0.113.50（ip）
+综合评分：100/100    告警数：2
+攻击阶段：初始访问
+命中标签：命令注入、文件包含、漏洞利用
+研判结论：真实攻击（置信度 83%）  研判方：heuristic
+攻击类型：命令注入、目录遍历 / 文件包含
+摘要：实体 203.0.113.50 在 0 秒内触发 2 条告警，主要为 命令注入、目录遍历 / 文件包含，覆盖 1 个攻击阶段，综合评分 100。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 203.0.113.50：已推送
+====================================================================
+
+====================================================================
+【严重】安全事件单 inc_1b775aa99d56
+攻击实体：203.0.113.50（ip）
+综合评分：100/100    告警数：2
+攻击阶段：初始访问
+命中标签：命令注入、文件包含、漏洞利用
+研判结论：真实攻击（置信度 83%）  研判方：heuristic
+攻击类型：命令注入、目录遍历 / 文件包含
+摘要：实体 203.0.113.50 在 0 秒内触发 2 条告警，主要为 命令注入、目录遍历 / 文件包含，覆盖 1 个攻击阶段，综合评分 100。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [演练] block_ip → 203.0.113.50：[演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-block 203.0.113.50 dir=in action=block remoteip=203.0.113.50 enable=yes
+  - [已执行] notify → 203.0.113.50：已推送
+====================================================================
+  ▶ 命令注入                     源 203.0.113.50    4 请求
+  ▶ SSRF 探测云元数据              源 198.51.100.60   3 请求
+
+====================================================================
+【高危】安全事件单 inc_c9a0cf5606ea
+攻击实体：198.51.100.60（ip）
+综合评分：78/100    告警数：2
+攻击阶段：初始访问
+命中标签：SSRF、漏洞利用
+研判结论：疑似攻击（置信度 55%）  研判方：heuristic
+攻击类型：SSRF / 云元数据探测
+摘要：实体 198.51.100.60 在 0 秒内触发 1 条告警，主要为 SSRF / 云元数据探测，覆盖 1 个攻击阶段，综合评分 78。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 198.51.100.60：已推送
+====================================================================
+
+====================================================================
+【严重】安全事件单 inc_c9a0cf5606ea
+攻击实体：198.51.100.60（ip）
+综合评分：88/100    告警数：4
+攻击阶段：初始访问
+命中标签：SSRF、文件包含、漏洞利用
+研判结论：真实攻击（置信度 80%）  研判方：heuristic
+攻击类型：目录遍历 / 文件包含、SSRF / 云元数据探测
+摘要：实体 198.51.100.60 在 0 秒内触发 4 条告警，主要为 目录遍历 / 文件包含、SSRF / 云元数据探测，覆盖 1 个攻击阶段，综合评分 88。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 198.51.100.60：已推送
+====================================================================
+  ▶ 目录遍历读取系统文件               源 198.51.100.70   3 请求
+
+====================================================================
+【严重】安全事件单 inc_5b2bfece43ed
+攻击实体：198.51.100.70（ip）
+综合评分：80/100    告警数：3
+攻击阶段：初始访问
+命中标签：文件包含、漏洞利用
+研判结论：真实攻击（置信度 79%）  研判方：heuristic
+攻击类型：目录遍历 / 文件包含
+摘要：实体 198.51.100.70 在 0 秒内触发 2 条告警，主要为 目录遍历 / 文件包含，覆盖 1 个攻击阶段，综合评分 80。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] notify → 198.51.100.70：已推送
+====================================================================
+
+====================================================================
+【严重】安全事件单 inc_5b2bfece43ed
+攻击实体：198.51.100.70（ip）
+综合评分：80/100    告警数：3
+攻击阶段：初始访问
+命中标签：文件包含、漏洞利用
+研判结论：真实攻击（置信度 79%）  研判方：heuristic
+攻击类型：目录遍历 / 文件包含
+摘要：实体 198.51.100.70 在 0 秒内触发 2 条告警，主要为 目录遍历 / 文件包含，覆盖 1 个攻击阶段，综合评分 80。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [演练] block_ip → 198.51.100.70：[演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-block 198.51.100.70 dir=in action=block remoteip=198.51.100.70 enable=yes
+  - [已执行] notify → 198.51.100.70：已推送
+====================================================================
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61070)
+Traceback (most recent call last):
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 449, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\http\server.py", line 415, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\wefro\.workbuddy\binaries\python\versions\3.13.12\Lib\socket.py", line 723, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] 你的主机中的软件中止了一个已建立的连接。
+----------------------------------------
+  ▶ 端口扫描                     源 192.0.2.80      11 请求
+
+  等待检测与研判完成…
+
+══════════════════════════════════════════════════════════════════════════
+  检测结果
+══════════════════════════════════════════════════════════════════════════
+  严重度      评分  攻击实体               阶段                         研判       告警
+  ────────────────────────────────────────────────────────────────────────────────────
+  严重       80  198.51.100.70      初始访问                       真实攻击     3
+  严重       88  198.51.100.60      初始访问                       真实攻击     4
+  严重      100  203.0.113.50       初始访问                       真实攻击     5
+  严重      100  203.0.113.40       侦察 → 初始访问 → 持久化            真实攻击     8
+  严重      100  198.51.100.30      侦察 → 凭据访问                  真实攻击     20
+  高危       70  198.51.100.20      初始访问                       疑似攻击     4
+  严重      100  203.0.113.11       侦察 → 初始访问                  真实攻击     13
+  高危       75  203.0.113.10       侦察                         疑似攻击     56
+  高危       72  192.0.2.80         侦察                         疑似攻击     11
+
+══════════════════════════════════════════════════════════════════════════
+  处置动作
+══════════════════════════════════════════════════════════════════════════
+  [已执行] notify         → 203.0.113.10                                 已推送
+  [已执行] notify         → 203.0.113.11                                 已推送
+  [已执行] notify         → 203.0.113.11                                 已推送
+  [演练] block_ip       → 203.0.113.11                                 [演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-
+  [已执行] notify         → 198.51.100.20                                已推送
+  [已执行] notify         → 198.51.100.30                                已推送
+  [已执行] notify         → 198.51.100.30                                已推送
+  [演练] block_ip       → 198.51.100.30                                [演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-
+  [已执行] notify         → 203.0.113.40                                 已推送
+  [演练] block_ip       → 203.0.113.40                                 [演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-
+  [已执行] notify         → 203.0.113.40                                 已推送
+  [已执行] notify         → 203.0.113.50                                 已推送
+  [演练] block_ip       → 203.0.113.50                                 [演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-
+  [已执行] notify         → 203.0.113.50                                 已推送
+  [演练] quarantine     → E:\dahuang\lab\webroot\uploads\shell.jsp     [演练] 将隔离 shell.jsp → E:\dahuang\data\quarantine\20261227-210
+  [已执行] notify         → 198.51.100.60                                已推送
+  [已执行] notify         → 198.51.100.60                                已推送
+  [演练] block_ip       → 198.51.100.60                                [演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-
+  [演练] block_ip       → 198.51.100.70                                [演练] 将执行: netsh advfirewall firewall add rule name=Sentinel-
+  [已执行] notify         → 198.51.100.70                                已推送
+  [已执行] notify         → 198.51.100.70                                已推送
+
+══════════════════════════════════════════════════════════════════════════
+  统计
+══════════════════════════════════════════════════════════════════════════
+  原始事件 110    告警 124    事件单 9    处置动作 21    封禁 6
+  研判：大模型 0 次 / 启发式 9 次    规则库 32 条    运行 13.6s
+  采集器 web_log  运行中    产出    69 事件  错误 0
+  采集器 host     运行中    产出     6 事件  错误 0
+  采集器 auth     运行中    产出     9 事件  错误 0
+  采集器 net      运行中    产出    26 事件  错误 0
+
+  态势看板： http://127.0.0.1:8090
+  Ctrl+C 退出
+
+
+====================================================================
+【严重】安全事件单 inc_2262c88956ee
+攻击实体：powershell.exe（process）
+综合评分：80/100    告警数：1
+攻击阶段：执行
+命中标签：可疑执行、执行
+研判结论：真实攻击（置信度 79%）  研判方：heuristic
+攻击类型：可疑命令行执行
+摘要：实体 powershell.exe 在 0 秒内触发 1 条告警，主要为 可疑命令行执行，覆盖 1 个攻击阶段，综合评分 80。（未启用模型研判：未配置大模型）
+已执行处置：
+  - [已执行] kill_process → powershell.exe(12600)：拒绝终止 powershell.exe(12600)：可执行文件位于受保护路径 c:\windows\system32
+  - [已执行] notify → powershell.exe：已推送
+====================================================================
