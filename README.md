@@ -1,4 +1,4 @@
-![logo](photos\Sentinel-logo.jpg)
+![logo](./photos\Sentinel-logo.jpg)
 # 大黄蜂哨兵 (Sentinel) · 安全智能体
 
 自动检测攻击并作出应对的本地安全智能体。四类数据源采集 → 规则 + 统计异常检测 → 攻击链关联 → 大模型研判 → 自动处置（封禁 IP / 终止进程 / 隔离文件 / 告警通知），带实时态势看板和本地靶场。
