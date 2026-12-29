@@ -135,6 +135,16 @@ input:focus{border-color:var(--accent)}
     <div class="kpi"><div class="label">运行状态</div><div class="value" id="k-uptime" style="font-size:20px">--</div><div class="sub" id="k-mode">--</div></div>
   </div>
 
+  <details class="card" style="margin-bottom:14px">
+    <summary style="cursor:pointer">为什么事件单总数、严重度环图和列表的数量不同？</summary>
+    <ul style="line-height:1.7;margin-bottom:0;padding-left:1.4em">
+      <li><strong>事件单</strong>显示库内总数。卡片下方的「严重」和严重度环图只统计最近更新的 200 单，列表最多显示最近更新的 60 单。例如库内有 201 单时，三处可以分别显示 201、200 和 60。</li>
+      <li><strong>攻击时间线</strong>展示近 30 分钟的原始事件和告警。两条线各按自己的峰值缩放，同样高不代表数量相同。</li>
+      <li><strong>攻击类型分布</strong>按最近 2,000 条告警中的标签计数，最多列出 10 个标签。一条告警可以有多个标签。</li>
+      <li><strong>攻击来源 TOP</strong>按库内全部告警的来源统计，最多列出 8 个来源。</li>
+    </ul>
+  </details>
+
   <div class="grid">
     <div class="card">
       <h3>攻击时间线 <span class="hint">近 30 分钟 · 事件 / 告警</span></h3>
