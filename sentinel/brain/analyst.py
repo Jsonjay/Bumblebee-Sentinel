@@ -96,12 +96,13 @@ class Analyst:
         if not self.usable:
             return self._heuristic(inc, reason="未配置大模型")
         if not self._allow():
+            if cached:
+                return cached
             return self._heuristic(inc, reason="触发调用频率限制")
 
         prompt = self._build_prompt(inc, evidence)
         try:
-            raw = self._call_llm(prompt)
-            verdict = self._parse(raw)
+            verdict = self._ask(prompt)
             verdict["analyst"] = "llm"
             verdict["model"] = self.model
             verdict["analyzed_at"] = time.time()
@@ -109,6 +110,10 @@ class Analyst:
         except Exception as exc:  # noqa: BLE001
             self.stats["errors"] += 1
             self.last_error = f"{type(exc).__name__}: {exc}"
+            # 复研判（评分变化触发）失败时保留上一次成功的模型结论，
+            # 不要用启发式把它降级掉（否则已封禁的事件单会出现「真实攻击 → 疑似攻击 55%」）
+            if cached:
+                return cached
             return self._heuristic(inc, reason=f"模型调用失败（{type(exc).__name__}）")
 
         with self._lock:
@@ -117,6 +122,18 @@ class Analyst:
         return verdict
 
     # ------------------------------------------------------------------
+    def _ask(self, prompt: str) -> Dict[str, Any]:
+        """调一次模型并解析结论。模型偶尔会重复输出两段 JSON 或返回截断内容，
+        解析失败时补充提示再要一次（只重试一次，仍受限流约束）。"""
+        raw = self._call_llm(prompt)
+        try:
+            return self._parse(raw)
+        except (ValueError, json.JSONDecodeError):
+            if not self._allow():
+                raise
+            raw = self._call_llm(prompt + "\n注意：只输出一个 JSON 对象，不要重复输出、不要截断。")
+            return self._parse(raw)
+
     def _allow(self) -> bool:
         now = time.time()
         with self._lock:
@@ -179,10 +196,11 @@ class Analyst:
         text = raw.strip()
         text = re.sub(r"^```(?:json)?", "", text).strip()
         text = re.sub(r"```$", "", text).strip()
-        start, end = text.find("{"), text.rfind("}")
-        if start == -1 or end == -1:
+        start = text.find("{")
+        if start == -1:
             raise ValueError("模型未返回 JSON")
-        data = json.loads(text[start:end + 1])
+        # raw_decode 只吃第一个完整对象：模型把 JSON 吐两遍 / 后面还挂着废话时也能解析
+        data, _end = json.JSONDecoder().raw_decode(text, start)
         verdict = str(data.get("verdict", "疑似攻击"))
         if verdict not in ("真实攻击", "疑似攻击", "误报"):
             verdict = "疑似攻击"
