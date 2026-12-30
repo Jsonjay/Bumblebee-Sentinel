@@ -155,8 +155,8 @@ class LabRequestHandler(BaseHTTPRequestHandler):
             pass
         return len(data)
 
-    def _finish(self, status: int, body: str) -> None:
-        size = self._send(status, body)
+    def _finish(self, status: int, body: str, ctype: str = "text/html; charset=utf-8") -> None:
+        size = self._send(status, body, ctype)
         self.target.log_access(
             self._client_ip(), self.command, self.path, status, size,
             self.headers.get("Referer", "-"), self.headers.get("User-Agent", "-"),

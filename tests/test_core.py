@@ -309,6 +309,80 @@ class TestAnalyst(unittest.TestCase):
         self.assertFalse(self.analyst.usable)
         self.assertIn("ok", self.analyst.test())
 
+    def test_parse_takes_first_json_object(self) -> None:
+        """模型偶尔会把 JSON 吐两遍，raw_decode 只取第一个对象。"""
+        raw = '{"verdict":"真实攻击","confidence":90}{"verdict":"误报","confidence":10}'
+        v = Analyst._parse(raw)
+        self.assertEqual(v["verdict"], "真实攻击")
+        self.assertEqual(v["confidence"], 90)
+
+    def test_parse_fenced_with_chatter(self) -> None:
+        raw = '研判如下：\n```json\n{"verdict":"疑似攻击","confidence":55}\n```\n以上。'
+        v = Analyst._parse(raw)
+        self.assertEqual(v["verdict"], "疑似攻击")
+        self.assertEqual(v["confidence"], 55)
+
+    def test_llm_retry_once_on_bad_json(self) -> None:
+        cfg = Config({"brain": {"enabled": True, "base_url": "http://127.0.0.1:9/v1",
+                                "model": "fake", "min_score": 0, "max_per_minute": 60}})
+        analyst = Analyst(cfg)
+        calls = []
+
+        def fake(prompt: str) -> str:
+            calls.append(prompt)
+            if len(calls) == 1:
+                return '{"verdict": "真实攻击"  <- 少了个逗号'   # 坏 JSON
+            return '{"verdict": "真实攻击", "confidence": 88}'
+
+        analyst._call_llm = fake  # type: ignore[method-assign]
+        inc = self._incident([
+            web_event(src_ip="203.0.113.9", path="/product",
+                      query="id=1 UNION SELECT a,b FROM users",
+                      decoded="1 UNION SELECT a,b FROM users"),
+        ])
+        v = analyst.analyze(inc, [])
+        self.assertEqual(v["analyst"], "llm")
+        self.assertEqual(v["verdict"], "真实攻击")
+        self.assertEqual(len(calls), 2)
+
+    def test_llm_failure_keeps_previous_verdict(self) -> None:
+        """复研判失败（模型抽风/限流）时不能用启发式把上一次的模型结论降级。"""
+        cfg = Config({"brain": {"enabled": True, "base_url": "http://127.0.0.1:9/v1",
+                                "model": "fake", "min_score": 0, "max_per_minute": 60}})
+        analyst = Analyst(cfg)
+        inc = self._incident([
+            web_event(src_ip="203.0.113.9", path="/product",
+                      query="id=1 UNION SELECT a,b FROM users",
+                      decoded="1 UNION SELECT a,b FROM users"),
+        ])
+        analyst._cache[inc.id] = {"verdict": "真实攻击", "confidence": 90, "analyst": "llm"}
+        analyst._cached_score[inc.id] = 0          # 评分差距 > 15 → 强制复研判
+        analyst._call_llm = lambda prompt: "完全不是 JSON"  # type: ignore[method-assign]
+        v = analyst.analyze(inc, [])
+        self.assertEqual(v["verdict"], "真实攻击")
+        self.assertEqual(v["analyst"], "llm")
+        self.assertEqual(analyst.stats["errors"], 1)
+
+
+class TestLabTarget(unittest.TestCase):
+    def test_health_ok(self) -> None:
+        """/health 之前把 content-type 当第三个参数传进 _finish，会 500 + traceback。"""
+        import urllib.request
+
+        from sentinel.lab.target import LabTarget
+
+        with tempfile.TemporaryDirectory() as d:
+            target = LabTarget(root=d, port=0, scan_ports=[0])
+            target.start()
+            try:
+                port = target._httpd.server_address[1]  # noqa: SLF001
+                with urllib.request.urlopen(f"http://127.0.0.1:{port}/health", timeout=5) as r:
+                    self.assertEqual(r.status, 200)
+                    self.assertEqual(r.read().decode(), "ok")
+                    self.assertIn("text/plain", r.headers.get("Content-Type", ""))
+            finally:
+                target.stop()
+
 
 class TestEndToEnd(unittest.TestCase):
     """不启动线程，直接把事件喂进 Agent，验证整条流水线。"""
